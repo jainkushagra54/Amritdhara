@@ -1,0 +1,14 @@
+Amritdhara/
+├─ App.js
+├─ assets/
+│  └─ sabarmati.jpg
+├─ screens/
+│  ├─ HomeScreen.js        // background image, translate control, volunteer inline form
+│  ├─ SensorsScreen.js     // nodes list with pH/turbidity/battery/status
+│  ├─ AlertsScreen.js      // severity-accented alerts list
+│  ├─ DevicesScreen.js     // device status, Pair removed
+│  └─ SettingsScreen.js    // notification & data sharing preferences
+├─ package.json
+├─ babel.config.js
+├─ README.md
+└─ (platform configs: android/, ios/, app.json/app.config.js if using Expo)
